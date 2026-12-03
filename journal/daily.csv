@@ -33,3 +33,5 @@ day_id,run_id,day,symbol,setups,signals,trades,wins,losses,stops,time_exits,r_gr
 2026-12-01|GLD,20261202T100046Z-e70d78,2026-12-01,GLD,orb:scanned,1,1,1,0,0,1,0.064893,0.045019,22.5198,,
 2026-12-02|GC=F,20261202T174507Z-b66411,2026-12-02,GC=F,orb:skipped(range too narrow: 0.065 ATR < 0.1),0,0,0,0,0,0,0.0,0.0,0.0,,
 2026-12-02|GLD,20261202T174507Z-b66411,2026-12-02,GLD,orb:skipped(range too narrow: 0.080 ATR < 0.1),0,0,0,0,0,0,0.0,0.0,0.0,,
+2026-12-03|GC=F,20261203T174507Z-fa6c34,2026-12-03,GC=F,orb:scanned,0,0,0,0,0,0,0.0,0.0,0.0,,
+2026-12-03|GLD,20261203T174507Z-fa6c34,2026-12-03,GLD,orb:scanned,0,0,0,0,0,0,0.0,0.0,0.0,,
