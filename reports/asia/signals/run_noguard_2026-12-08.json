@@ -1,0 +1,34 @@
+{
+  "run_id": "20261208T081337Z-7317be",
+  "started_utc": "2026-12-08T08:13:37+00:00",
+  "git_commit": "b6d7b6d8f6f1",
+  "git_dirty": true,
+  "config_hash": "ada458674381",
+  "data_hash": "ef1cd0a7322e",
+  "guard": "off",
+  "runs": [
+    {
+      "setup": "orb",
+      "symbol": "GC=F",
+      "params": {
+        "or_minutes": 15,
+        "k": 2.0,
+        "stop_fraction": 1.0,
+        "min_range_atr": 0.1,
+        "max_range_atr": 0.6,
+        "atr_days": 14,
+        "volume_mult": 1.2,
+        "volume_lookback_sessions": 10,
+        "volume_min_sessions": 5,
+        "last_entry": "11:30",
+        "max_signals_per_day": 1
+      },
+      "days": 55,
+      "signals": 25,
+      "files": [
+        "reports/asia/signals/orb_GC_F_noguard_2026-12-08_signals.csv",
+        "reports/asia/signals/orb_GC_F_noguard_2026-12-08_days.csv"
+      ]
+    }
+  ]
+}

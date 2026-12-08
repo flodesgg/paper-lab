@@ -1,0 +1,63 @@
+day,setup,symbol,status,reason,signals,blocked,rejected,reject_reasons,info
+2026-09-11,orb,GC=F,skipped,no session bars,0,0,0,,atr=100.229
+2026-09-14,orb,GC=F,skipped,range too narrow: 0.068 ATR < 0.1,0,0,0,,atr=96.7643;or_high=4364.5;or_low=4357.9;or_range=6.6001;range_atr=0.068208
+2026-09-15,orb,GC=F,skipped,range too narrow: 0.089 ATR < 0.1,0,0,0,,atr=99.2071;or_high=4335.7;or_low=4326.9;or_range=8.80029;range_atr=0.0887063
+2026-09-16,orb,GC=F,skipped,range too narrow: 0.068 ATR < 0.1,0,0,0,,atr=90.9142;or_high=4376.2;or_low=4370;or_range=6.2002;range_atr=0.0681983
+2026-09-17,orb,GC=F,scanned,,0,0,12,volume profile has 3 sessions < 5 | volume profile has 3 sessions < 5 | volume profile has 3 sessions < 5 | volume profile has 3 sessions < 5 | volume profile has 3 sessions < 5 | volume profile has 3 sessions < 5 | volume profile has 3 sessions < 5 | volume profile has 3 sessions < 5 | volume profile has 3 sessions < 5 | volume profile has 3 sessions < 5 | volume profile has 3 sessions < 5 | volume profile has 3 sessions < 5,atr=94.3285;or_high=4362.1;or_low=4347.8;or_range=14.3003;range_atr=0.151601
+2026-09-18,orb,GC=F,skipped,range too narrow: 0.067 ATR < 0.1,0,0,0,,atr=99.0214;or_high=4435.6;or_low=4429;or_range=6.6001;range_atr=0.0666533
+2026-09-21,orb,GC=F,scanned,,0,0,2,"short break, volume 0.54x < 1.2x | long break, volume 1.06x < 1.2x",atr=87.4285;or_high=4393.7;or_low=4383.1;or_range=10.6001;range_atr=0.121243
+2026-09-22,orb,GC=F,scanned,,1,0,0,,atr=81.5214;or_high=4360;or_low=4351.3;or_range=8.7002;range_atr=0.106723
+2026-09-23,orb,GC=F,scanned,,1,0,0,,atr=78.4143;or_high=4369.6;or_low=4360.5;or_range=9.1001;range_atr=0.116052
+2026-09-24,orb,GC=F,scanned,,1,0,1,"long break, volume 0.81x < 1.2x",atr=83.2214;or_high=4320;or_low=4309;or_range=11;range_atr=0.132177
+2026-09-25,orb,GC=F,skipped,range too narrow: 0.084 ATR < 0.1,0,0,0,,atr=82.9358;or_high=4315.6;or_low=4308.6;or_range=7;range_atr=0.0844027
+2026-09-28,orb,GC=F,skipped,range too narrow: 0.083 ATR < 0.1,0,0,0,,atr=73.4929;or_high=4198.5;or_low=4192.4;or_range=6.1001;range_atr=0.0830026
+2026-09-29,orb,GC=F,scanned,,1,0,3,"long break, volume 0.98x < 1.2x | long break, volume 0.88x < 1.2x | long break, volume 1.01x < 1.2x",atr=78.2215;or_high=4176.6;or_low=4167.4;or_range=9.2002;range_atr=0.117617
+2026-09-30,orb,GC=F,scanned,,1,0,0,,atr=80.7357;or_high=4229.8;or_low=4221.6;or_range=8.19971;range_atr=0.101562
+2026-10-01,orb,GC=F,scanned,,1,0,0,,atr=77.9358;or_high=4213.5;or_low=4202;or_range=11.5;range_atr=0.147557
+2026-10-02,orb,GC=F,scanned,,1,0,0,,atr=77.7072;or_high=4217.8;or_low=4207.6;or_range=10.1997;range_atr=0.131258
+2026-10-05,orb,GC=F,scanned,,1,0,5,"long break, volume 0.67x < 1.2x | long break, volume 0.87x < 1.2x | long break, volume 0.37x < 1.2x | long break, volume 0.95x < 1.2x | long break, volume 1.06x < 1.2x",atr=69.5072;or_high=4187.3;or_low=4177.9;or_range=9.3999;range_atr=0.135236
+2026-10-06,orb,GC=F,scanned,,1,0,0,,atr=68.1429;or_high=4165.4;or_low=4155.5;or_range=9.8999;range_atr=0.145281
+2026-10-07,orb,GC=F,skipped,range too narrow: 0.068 ATR < 0.1,0,0,0,,atr=72.1143;or_high=4161.4;or_low=4156.5;or_range=4.8999;range_atr=0.0679463
+2026-10-08,orb,GC=F,scanned,,1,0,6,"long break, volume 0.94x < 1.2x | long break, volume 1.03x < 1.2x | long break, volume 0.80x < 1.2x | long break, volume 0.56x < 1.2x | long break, volume 0.48x < 1.2x | long break, volume 0.75x < 1.2x",atr=76.1572;or_high=4150.5;or_low=4142.7;or_range=7.7998;range_atr=0.102417
+2026-10-09,orb,GC=F,skipped,range too narrow: 0.065 ATR < 0.1,0,0,0,,atr=72.8286;or_high=4222.8;or_low=4218.1;or_range=4.69971;range_atr=0.0645311
+2026-10-12,orb,GC=F,skipped,range too narrow: 0.042 ATR < 0.1,0,0,0,,atr=69.0571;or_high=4211.9;or_low=4209;or_range=2.8999;range_atr=0.0419928
+2026-10-13,orb,GC=F,skipped,range too narrow: 0.095 ATR < 0.1,0,0,0,,atr=69.1857;or_high=4217.6;or_low=4211;or_range=6.6001;range_atr=0.0953969
+2026-10-14,orb,GC=F,scanned,,1,0,3,"short break, volume 0.54x < 1.2x | long break, volume 1.01x < 1.2x | long break, volume 0.78x < 1.2x",atr=71.5571;or_high=4175.2;or_low=4167.6;or_range=7.6001;range_atr=0.10621
+2026-10-15,orb,GC=F,scanned,,1,0,0,,atr=65.8714;or_high=4165.2;or_low=4157;or_range=8.2002;range_atr=0.124488
+2026-10-16,orb,GC=F,scanned,,1,0,0,,atr=67.8285;or_high=4208.2;or_low=4197.4;or_range=10.8003;range_atr=0.159229
+2026-10-19,orb,GC=F,scanned,,1,0,1,"short break, volume 0.76x < 1.2x",atr=63.6285;or_high=4209.7;or_low=4202.6;or_range=7.1001;range_atr=0.111587
+2026-10-20,orb,GC=F,scanned,,1,0,1,"short break, volume 1.20x < 1.2x",atr=60.0213;or_high=4155.5;or_low=4147.2;or_range=8.2998;range_atr=0.138281
+2026-10-21,orb,GC=F,skipped,range too narrow: 0.081 ATR < 0.1,0,0,0,,atr=61.7927;or_high=4134.2;or_low=4129.2;or_range=5;range_atr=0.0809157
+2026-10-22,orb,GC=F,scanned,,1,0,0,,atr=60.9427;or_high=4116.7;or_low=4105.2;or_range=11.5;range_atr=0.188702
+2026-10-23,orb,GC=F,skipped,range too narrow: 0.072 ATR < 0.1,0,0,0,,atr=63.6499;or_high=4030.9;or_low=4026.3;or_range=4.59985;range_atr=0.0722681
+2026-10-26,orb,GC=F,scanned,,1,0,1,"long break, volume 0.85x < 1.2x",atr=58.307;or_high=4030.2;or_low=4022.5;or_range=7.69995;range_atr=0.132059
+2026-10-27,orb,GC=F,scanned,,1,0,3,"short break, volume 0.85x < 1.2x | short break, volume 0.62x < 1.2x | short break, volume 0.71x < 1.2x",atr=55.8428;or_high=4014.9;or_low=4009;or_range=5.8999;range_atr=0.105652
+2026-10-28,orb,GC=F,scanned,,1,0,5,"long break, volume 1.16x < 1.2x | long break, volume 0.74x < 1.2x | long break, volume 0.48x < 1.2x | long break, volume 0.76x < 1.2x | long break, volume 0.87x < 1.2x",atr=60.2856;or_high=4062.2;or_low=4056.1;or_range=6.09985;range_atr=0.101183
+2026-10-29,orb,GC=F,scanned,,1,0,1,"short break, volume 1.19x < 1.2x",atr=58.8142;or_high=4046.9;or_low=4034.1;or_range=12.7998;range_atr=0.217631
+2026-10-30,orb,GC=F,scanned,,1,0,0,,atr=60.8571;or_high=3996;or_low=3982.2;or_range=13.8;range_atr=0.226761
+2026-11-02,orb,GC=F,scanned,,1,0,0,,atr=59.9143;or_high=3914.7;or_low=3905.7;or_range=9;range_atr=0.150215
+2026-11-03,orb,GC=F,scanned,,1,0,0,,atr=61.8857;or_high=3920.4;or_low=3914.1;or_range=6.2998;range_atr=0.101797
+2026-11-04,orb,GC=F,scanned,,1,0,0,,atr=66.2143;or_high=4048.8;or_low=4030.9;or_range=17.9001;range_atr=0.270337
+2026-11-05,orb,GC=F,scanned,,1,0,0,,atr=73.2714;or_high=4140.4;or_low=4129.1;or_range=11.2998;range_atr=0.154218
+2026-11-06,orb,GC=F,skipped,range too narrow: 0.098 ATR < 0.1,0,0,0,,atr=76.4857;or_high=4067.1;or_low=4059.6;or_range=7.5;range_atr=0.0980575
+2026-11-09,orb,GC=F,scanned,,1,0,1,"long break, volume 0.71x < 1.2x",atr=74.0571;or_high=4101.9;or_low=4094.4;or_range=7.5;range_atr=0.101273
+2026-11-10,orb,GC=F,skipped,range too narrow: 0.094 ATR < 0.1,0,0,0,,atr=74.4928;or_high=4127.3;or_low=4120.3;or_range=7;range_atr=0.0939688
+2026-11-11,orb,GC=F,skipped,range too narrow: 0.041 ATR < 0.1,0,0,0,,atr=83.4428;or_high=4067.9;or_low=4064.5;or_range=3.3999;range_atr=0.0407453
+2026-11-12,orb,GC=F,skipped,range too narrow: 0.094 ATR < 0.1,0,0,0,,atr=84.9714;or_high=3970.4;or_low=3962.4;or_range=8;range_atr=0.0941493
+2026-11-13,orb,GC=F,skipped,range too narrow: 0.090 ATR < 0.1,0,0,0,,atr=90.0714;or_high=3905.4;or_low=3897.3;or_range=8.09985;range_atr=0.089927
+2026-11-16,orb,GC=F,skipped,range too narrow: 0.055 ATR < 0.1,0,0,0,,atr=86.5999;or_high=3862.2;or_low=3857.4;or_range=4.80005;range_atr=0.0554279
+2026-11-17,orb,GC=F,scanned,,1,0,0,,atr=80.3857;or_high=3874.2;or_low=3865;or_range=9.19995;range_atr=0.114448
+2026-11-18,orb,GC=F,scanned,,1,0,0,,atr=82.9;or_high=3776;or_low=3760.1;or_range=15.8999;range_atr=0.191796
+2026-11-19,orb,GC=F,scanned,,1,0,6,"short break, volume 0.70x < 1.2x | short break, volume 0.55x < 1.2x | short break, volume 0.98x < 1.2x | short break, volume 0.96x < 1.2x | short break, volume 0.56x < 1.2x | short break, volume 0.52x < 1.2x",atr=86.7499;or_high=3743.8;or_low=3734;or_range=9.80005;range_atr=0.112969
+2026-11-20,orb,GC=F,scanned,,1,0,0,,atr=87.7142;or_high=3579.7;or_low=3568.5;or_range=11.2;range_atr=0.127687
+2026-11-23,orb,GC=F,scanned,,1,0,0,,atr=85.7;or_high=3620.1;or_low=3601.2;or_range=18.9001;range_atr=0.220539
+2026-11-24,orb,GC=F,scanned,,1,0,1,"short break, volume 0.72x < 1.2x",atr=91.3;or_high=3628;or_low=3617.3;or_range=10.7;range_atr=0.117196
+2026-11-25,orb,GC=F,scanned,,1,0,2,"long break, volume 0.69x < 1.2x | long break, volume 0.28x < 1.2x",atr=98.35;or_high=3525.3;or_low=3514.5;or_range=10.8;range_atr=0.109812
+2026-11-26,orb,GC=F,skipped,no session bars,0,0,0,,atr=101.157
+2026-11-27,orb,GC=F,skipped,no session bars,0,0,0,,atr=98.1214
+2026-11-30,orb,GC=F,skipped,range too narrow: 0.094 ATR < 0.1,0,0,0,,atr=96.7643;or_high=3688.7;or_low=3679.6;or_range=9.09985;range_atr=0.0940414
+2026-12-01,orb,GC=F,scanned,,1,0,1,"long break, volume 0.57x < 1.2x",atr=93.0143;or_high=3678.4;or_low=3667;or_range=11.3999;range_atr=0.122561
+2026-12-02,orb,GC=F,skipped,range too narrow: 0.069 ATR < 0.1,0,0,0,,atr=95.5143;or_high=3643.8;or_low=3637.2;or_range=6.6001;range_atr=0.0691006
+2026-12-03,orb,GC=F,skipped,range too narrow: 0.076 ATR < 0.1,0,0,0,,atr=102.129;or_high=3691;or_low=3683.2;or_range=7.80005;range_atr=0.0763748
+2026-12-04,orb,GC=F,scanned,,0,0,5,"long break, volume 1.15x < 1.2x | long break, volume 0.20x < 1.2x | long break, volume 0.42x < 1.2x | long break, volume 0.59x < 1.2x | long break, volume 0.86x < 1.2x",atr=107.243;or_high=3667;or_low=3653.9;or_range=13.1001;range_atr=0.122154
+2026-12-07,orb,GC=F,scanned,,1,0,0,,atr=106.964;or_high=3814.9;or_low=3792.7;or_range=22.2;range_atr=0.207545

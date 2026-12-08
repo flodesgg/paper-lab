@@ -51,7 +51,13 @@ from paper_lab.data.synthetic import resample_bars, synthetic_bars
 from paper_lab.data.validate import overall_status, validate_series, write_reports
 from paper_lab.execution.backtest import run_backtest
 from paper_lab.execution.sensitivity import summarize, table
-from paper_lab.live.agent import CommitError, commit_outputs, launch_agent_plist, push
+from paper_lab.live.agent import (
+    CommitError,
+    commit_outputs,
+    commit_paths,
+    launch_agent_plist,
+    push,
+)
 from paper_lab.live.forward import (
     ForwardBusyError,
     forward_lock,
@@ -528,12 +534,15 @@ def _cmd_forward(args: argparse.Namespace) -> int:
                 print(f"weekly report -> {p}")
             rc = 1 if fetch_errors else 0
             if args.commit:
+                tag = "" if args.config.name == "config.yaml" else f" [{args.config.stem}]"
                 msg = (
-                    f"forward {as_of.tz_convert(cfg.session.timezone).date()}: "
+                    f"forward{tag} {as_of.tz_convert(cfg.session.timezone).date()}: "
                     f"{res.days_processed} session(s), {res.trades} trade(s) (run {info.run_id})"
                 )
                 try:
-                    commit = commit_outputs(repo, msg)
+                    commit = commit_outputs(
+                        repo, msg, commit_paths(cfg.paths.journal, cfg.paths.reports)
+                    )
                 except (CommitError, OSError) as e:
                     log.error("forward: commit failed: %s", e)
                     print(f"commit failed: {e}", file=sys.stderr)
@@ -586,7 +595,8 @@ def _cmd_agent_plist(args: argparse.Namespace) -> int:
     if not uv:
         print("uv not found on PATH; pass --uv /path/to/uv", file=sys.stderr)
         return 2
-    sys.stdout.write(launch_agent_plist(Path("."), Path(uv), cfg.forward.schedule_local).decode())
+    plist = launch_agent_plist(Path("."), Path(uv), cfg.forward.schedule_local, args.config)
+    sys.stdout.write(plist.decode())
     return 0
 
 

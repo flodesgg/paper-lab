@@ -319,3 +319,39 @@ def test_agent_script_syntax_and_usage() -> None:
     subprocess.run(["zsh", "-n", str(script)], check=True)
     r = subprocess.run(["zsh", str(script)], capture_output=True, text=True)
     assert r.returncode == 2 and "usage" in r.stderr
+
+
+def test_session_configs_get_their_own_agent_and_commit_paths() -> None:
+    """configs/<name>.yaml runs as its own LaunchAgent and commits only its own outputs;
+    config.yaml keeps the original label and paths (EXP-001 forward loop unchanged)."""
+    import plistlib
+    from datetime import time
+    from pathlib import Path
+
+    from paper_lab.config import load_config
+    from paper_lab.live.agent import COMMIT_PATHS, agent_label, commit_paths, launch_agent_plist
+
+    assert agent_label(Path("config.yaml")) == "com.paperlab.forward"
+    assert agent_label(Path("configs/london.yaml")) == "com.paperlab.forward.london"
+    assert commit_paths(Path("journal"), Path("reports")) == COMMIT_PATHS
+    assert commit_paths(Path("journal/asia"), Path("reports/asia")) == [
+        "data_archive/MANIFEST.csv",
+        "journal/asia",
+        "reports/asia/weekly_*.md",
+    ]
+
+    p = plistlib.loads(
+        launch_agent_plist(Path("."), Path("/uv"), [time(4, 45)], Path("configs/asia.yaml"))
+    )
+    assert p["Label"] == "com.paperlab.forward.asia"
+    assert "--config 'configs/asia.yaml' forward" in p["ProgramArguments"][2]
+    d = plistlib.loads(launch_agent_plist(Path("."), Path("/uv"), [time(18, 45)]))
+    assert d["Label"] == "com.paperlab.forward" and "--config" not in d["ProgramArguments"][2]
+
+    base, _ = load_config(Path("config.yaml"))
+    assert base.strategy_hash() == "219b8dfb9257"  # EXP-001 pin untouched
+    for name in ("london", "asia"):
+        cfg, _ = load_config(Path(f"configs/{name}.yaml"))
+        assert cfg.paths.journal == Path(f"journal/{name}")
+        assert cfg.news_guard.mode == "off"
+        assert [i.symbol for i in cfg.instruments] == ["GC=F"]

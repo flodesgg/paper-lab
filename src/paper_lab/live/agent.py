@@ -53,19 +53,36 @@ def push(repo: Path) -> tuple[bool, str]:
     return r.returncode == 0, (r.stderr or r.stdout).strip()
 
 
-def launch_agent_plist(repo: Path, uv: Path, schedule: list[time]) -> bytes:
+def agent_label(config: Path) -> str:
+    """One LaunchAgent per config file: the default config keeps the original label, every
+    other config (e.g. configs/london.yaml) gets its own (com.paperlab.forward.london)."""
+    return LABEL if config.name == "config.yaml" else f"{LABEL}.{config.stem}"
+
+
+def commit_paths(journal: Path, reports: Path) -> list[str]:
+    """What the forward loop of one config may commit: its journal and weekly reports."""
+    return ["data_archive/MANIFEST.csv", journal.as_posix(), f"{reports.as_posix()}/weekly_*.md"]
+
+
+def launch_agent_plist(
+    repo: Path, uv: Path, schedule: list[time], config: Path = Path("config.yaml")
+) -> bytes:
     """LaunchAgent: run the forward loop at the scheduled local times; a time missed while
     the Mac sleeps runs on wake (launchd coalesces it), and RunAtLoad catches up at login."""
     repo = repo.resolve()
-    cmd = f"cd '{repo}' && exec '{uv}' run --frozen paper-lab forward --commit --push"
+    cfg_arg = "" if config.name == "config.yaml" else f" --config '{config.as_posix()}'"
+    cmd = f"cd '{repo}' && exec '{uv}' run --frozen paper-lab{cfg_arg} forward --commit --push"
+    label = agent_label(config)
+    logs = repo / "logs"
+    suffix = "" if label == LABEL else f".{config.stem}"
     plist = {
-        "Label": LABEL,
+        "Label": label,
         "ProgramArguments": ["/bin/zsh", "-lc", cmd],
         "WorkingDirectory": str(repo),
         "StartCalendarInterval": [{"Hour": t.hour, "Minute": t.minute} for t in schedule],
         "RunAtLoad": True,
-        "StandardOutPath": str(repo / "logs" / "launchd.out.log"),
-        "StandardErrorPath": str(repo / "logs" / "launchd.err.log"),
+        "StandardOutPath": str(logs / f"launchd{suffix}.out.log"),
+        "StandardErrorPath": str(logs / f"launchd{suffix}.err.log"),
         "ProcessType": "Background",
     }
     return plistlib.dumps(plist)

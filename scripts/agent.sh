@@ -1,11 +1,20 @@
 #!/bin/zsh
 # Install / remove / inspect the launchd LaunchAgent that runs the forward paper loop.
-# Run it yourself from the repo:   scripts/agent.sh install | uninstall | status | run-now
-# It only touches ~/Library/LaunchAgents/com.paperlab.forward.plist (your user account).
+# Run it yourself from the repo:   scripts/agent.sh install | uninstall | status | run-now [config]
+#   scripts/agent.sh install                       -> NY session (config.yaml)
+#   scripts/agent.sh install configs/london.yaml   -> London session, its own LaunchAgent
+# It only touches ~/Library/LaunchAgents/com.paperlab.forward[.<config>].plist (your account).
 set -euo pipefail
 
-LABEL=com.paperlab.forward
 REPO=${0:A:h:h}
+CONFIG=${2:-config.yaml}
+if [[ "${CONFIG:t}" == "config.yaml" ]]; then
+  LABEL=com.paperlab.forward
+  JOURNAL=journal
+else
+  LABEL=com.paperlab.forward.${CONFIG:t:r}
+  JOURNAL=journal/${CONFIG:t:r}
+fi
 PLIST="$HOME/Library/LaunchAgents/$LABEL.plist"
 DOMAIN="gui/$(id -u)"
 
@@ -13,7 +22,7 @@ case "${1:-}" in
   install)
     mkdir -p "$REPO/logs" "$HOME/Library/LaunchAgents"
     cd "$REPO"
-    uv run --frozen paper-lab agent-plist > "$PLIST.tmp"
+    uv run --frozen paper-lab --config "$CONFIG" agent-plist > "$PLIST.tmp"
     plutil -lint "$PLIST.tmp" >/dev/null
     mv "$PLIST.tmp" "$PLIST"
     launchctl bootout "$DOMAIN/$LABEL" 2>/dev/null || true
@@ -35,13 +44,13 @@ case "${1:-}" in
     else
       echo "not installed"
     fi
-    [[ -f "$REPO/journal/runs.csv" ]] && { echo "last runs:"; tail -n 3 "$REPO/journal/runs.csv"; }
+    [[ -f "$REPO/$JOURNAL/runs.csv" ]] && { echo "last runs:"; tail -n 3 "$REPO/$JOURNAL/runs.csv"; }
     ;;
   run-now)
     launchctl kickstart -k "$DOMAIN/$LABEL"
     ;;
   *)
-    echo "usage: $0 install | uninstall | status | run-now" >&2
+    echo "usage: $0 install | uninstall | status | run-now [config]" >&2
     exit 2
     ;;
 esac

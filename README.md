@@ -30,6 +30,17 @@ Every number below links to a file produced by the code.
 - **Forward paper test** from 2026-11-09 (out-of-sample): journal in [journal/](journal/).
   Too few sessions and trades so far for any statement.
 
+### Other sessions (London, Tokyo)
+The same ORB rules are being registered for gold at the **London open** (`configs/london.yaml`,
+EXP-002, 08:00–11:00 London) and the **Tokyo open** (`configs/asia.yaml`, EXP-003, 09:00–12:00
+Tokyo). Each config has its own journal, reports, experiments and LaunchAgent; `config.yaml` and
+EXP-001 are untouched. Status: draft, waiting for approval — no results yet.
+
+```zsh
+uv run paper-lab --config configs/london.yaml check-config
+scripts/agent.sh install configs/london.yaml     # forward loop for that session
+```
+
 ## Limitations (read before the results above)
 - **Tiny sample.** Free 5-minute history covers ~60 calendar days, so the backtest has 26
   trades. The CI is wide; the result can neither confirm nor rule out an edge.
