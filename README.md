@@ -31,10 +31,11 @@ Every number below links to a file produced by the code.
   Too few sessions and trades so far for any statement.
 
 ### Other sessions (London, Tokyo)
-The same ORB rules are being registered for gold at the **London open** (`configs/london.yaml`,
-EXP-002, 08:00–11:00 London) and the **Tokyo open** (`configs/asia.yaml`, EXP-003, 09:00–12:00
-Tokyo). Each config has its own journal, reports, experiments and LaunchAgent; `config.yaml` and
-EXP-001 are untouched. Status: draft, waiting for approval — no results yet.
+Two more experiments are registered for gold outside New York: the **Asian-range breakout at
+the London open** (`configs/london.yaml`, EXP-002, setup `pre_range`: range 00:00–08:00 London,
+traded 08:00–11:00) and the **15-minute ORB at the Tokyo open** (`configs/asia.yaml`, EXP-003,
+09:00–12:00 Tokyo). Each config has its own journal, reports, experiments and LaunchAgent;
+`config.yaml` and EXP-001 are untouched. Status: draft, waiting for approval — no results yet.
 
 ```zsh
 uv run paper-lab --config configs/london.yaml check-config

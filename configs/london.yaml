@@ -84,8 +84,24 @@ news_guard:
 # schema. Defaults were fixed on 2026-11-09 WITHOUT looking at results (docs/decisions.md);
 # any change must reference a pre-registered experiment (EXP-NNN) in the commit message.
 setups:
-  orb:
+  # EXP-002: the Asian (pre-London) range broken at the London open — the setup Nick trades by
+  # hand (TRADING_PLAN.md, `london-asia-breakout`). Parameters fixed 2026-12-08 before any
+  # result was seen. ORB stays configured but disabled for this session.
+  pre_range:
     enabled: true
+    interval: 5m
+    params:
+      range_start: "00:00"       # Europe/London = 01:00 Denmark; range = 00:00-08:00 London
+      min_range_coverage: 0.90   # >= 90 % of the 96 five-minute bars must exist
+      k: 2.0                     # target = k x risk
+      stop_fraction: 1.0         # stop at the opposite side of the range
+      min_range_atr: 0.15        # skip days whose range / ATR(14 daily) is below this ...
+      max_range_atr: 0.80        # ... or above this (stop would be too far)
+      atr_days: 14
+      last_entry: "10:30"        # Europe/London; no new signals after this bar close
+      max_signals_per_day: 1
+  orb:
+    enabled: false
     interval: 5m
     params:
       or_minutes: 15             # opening range = first N session minutes

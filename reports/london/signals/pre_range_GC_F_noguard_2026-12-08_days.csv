@@ -1,0 +1,63 @@
+day,setup,symbol,status,reason,signals,blocked,rejected,reject_reasons,info
+2026-09-11,pre_range,GC=F,skipped,incomplete pre-session range: 0/96 bars,0,0,0,,
+2026-09-14,pre_range,GC=F,scanned,,1,0,0,,atr=96.7643;coverage=1;range=35.8999;range_atr=0.371004;range_high=4396.8;range_low=4360.9
+2026-09-15,pre_range,GC=F,scanned,,1,0,0,,atr=99.2071;coverage=1;range=34.4004;range_atr=0.346753;range_high=4358.2;range_low=4323.8
+2026-09-16,pre_range,GC=F,scanned,,0,0,0,,atr=90.9142;coverage=1;range=66.6997;range_atr=0.733655;range_high=4381.9;range_low=4315.2
+2026-09-17,pre_range,GC=F,scanned,,1,0,0,,atr=94.3285;coverage=1;range=59.4004;range_atr=0.629718;range_high=4356.2;range_low=4296.8
+2026-09-18,pre_range,GC=F,scanned,,1,0,0,,atr=99.0214;coverage=1;range=64.8999;range_atr=0.655413;range_high=4437.1;range_low=4372.2
+2026-09-21,pre_range,GC=F,scanned,,1,0,0,,atr=87.4285;coverage=1;range=38.6001;range_atr=0.441505;range_high=4422.1;range_low=4383.5
+2026-09-22,pre_range,GC=F,scanned,,1,0,0,,atr=81.5214;coverage=1;range=62.3003;range_atr=0.76422;range_high=4414.1;range_low=4351.8
+2026-09-23,pre_range,GC=F,scanned,,1,0,0,,atr=78.4143;coverage=1;range=44.2002;range_atr=0.563675;range_high=4407.5;range_low=4363.3
+2026-09-24,pre_range,GC=F,scanned,,1,0,0,,atr=83.2214;coverage=1;range=30;range_atr=0.360484;range_high=4338;range_low=4308
+2026-09-25,pre_range,GC=F,scanned,,1,0,0,,atr=82.9358;coverage=1;range=40.7002;range_atr=0.490744;range_high=4331;range_low=4290.3
+2026-09-28,pre_range,GC=F,skipped,range too wide: 1.446 ATR > 0.8,0,0,0,,
+2026-09-29,pre_range,GC=F,scanned,,0,0,0,,atr=78.2215;coverage=1;range=34.2998;range_atr=0.438496;range_high=4179.5;range_low=4145.2
+2026-09-30,pre_range,GC=F,scanned,,1,0,0,,atr=80.7357;coverage=1;range=29.3999;range_atr=0.36415;range_high=4227;range_low=4197.6
+2026-10-01,pre_range,GC=F,scanned,,0,0,0,,atr=77.9358;coverage=1;range=53.3999;range_atr=0.685178;range_high=4222.8;range_low=4169.4
+2026-10-02,pre_range,GC=F,skipped,range too wide: 0.822 ATR > 0.8,0,0,0,,
+2026-10-05,pre_range,GC=F,scanned,,1,0,0,,atr=69.5072;coverage=1;range=38.7002;range_atr=0.55678;range_high=4191;range_low=4152.3
+2026-10-06,pre_range,GC=F,scanned,,1,0,0,,atr=68.1429;coverage=1;range=48.8999;range_atr=0.717608;range_high=4179.6;range_low=4130.7
+2026-10-07,pre_range,GC=F,scanned,,1,0,0,,atr=72.1143;coverage=1;range=44.5996;range_atr=0.618457;range_high=4197.8;range_low=4153.2
+2026-10-08,pre_range,GC=F,scanned,,0,0,0,,atr=76.1572;coverage=1;range=36.7998;range_atr=0.483209;range_high=4166.8;range_low=4130
+2026-10-09,pre_range,GC=F,skipped,range too wide: 0.998 ATR > 0.8,0,0,0,,
+2026-10-12,pre_range,GC=F,scanned,,1,0,0,,atr=69.0571;coverage=1;range=39.3999;range_atr=0.570541;range_high=4242.3;range_low=4202.9
+2026-10-13,pre_range,GC=F,scanned,,0,0,0,,atr=69.1857;coverage=1;range=51.0996;range_atr=0.738587;range_high=4224.8;range_low=4173.7
+2026-10-14,pre_range,GC=F,scanned,,1,0,0,,atr=71.5571;coverage=1;range=26.5;range_atr=0.370334;range_high=4193.5;range_low=4167
+2026-10-15,pre_range,GC=F,skipped,range too wide: 0.947 ATR > 0.8,0,0,0,,
+2026-10-16,pre_range,GC=F,scanned,,1,0,0,,atr=67.8285;coverage=1;range=40.3999;range_atr=0.595618;range_high=4207.9;range_low=4167.5
+2026-10-19,pre_range,GC=F,scanned,,1,0,0,,atr=63.6285;coverage=1;range=22.7998;range_atr=0.358327;range_high=4208.4;range_low=4185.6
+2026-10-20,pre_range,GC=F,scanned,,0,0,0,,atr=60.0213;coverage=1;range=32;range_atr=0.533144;range_high=4166.5;range_low=4134.5
+2026-10-21,pre_range,GC=F,scanned,,0,0,0,,atr=61.7927;coverage=1;range=23.7002;range_atr=0.383543;range_high=4147.7;range_low=4124
+2026-10-22,pre_range,GC=F,skipped,range too wide: 1.080 ATR > 0.8,0,0,0,,
+2026-10-23,pre_range,GC=F,scanned,,0,0,0,,atr=63.6499;coverage=1;range=46.5;range_atr=0.730559;range_high=4047.4;range_low=4000.9
+2026-10-26,pre_range,GC=F,scanned,,1,0,0,,atr=58.307;coverage=1;range=42;range_atr=0.720325;range_high=4032.9;range_low=3990.9
+2026-10-27,pre_range,GC=F,scanned,,1,0,0,,atr=55.8428;coverage=1;range=29.2998;range_atr=0.524684;range_high=4038.9;range_low=4009.6
+2026-10-28,pre_range,GC=F,scanned,,0,0,0,,atr=60.2856;coverage=1;range=43.6001;range_atr=0.723225;range_high=4084.1;range_low=4040.5
+2026-10-29,pre_range,GC=F,skipped,range too wide: 0.809 ATR > 0.8,0,0,0,,
+2026-10-30,pre_range,GC=F,skipped,range too wide: 0.922 ATR > 0.8,0,0,0,,
+2026-11-02,pre_range,GC=F,scanned,,0,0,0,,atr=59.9143;coverage=1;range=28.1001;range_atr=0.469005;range_high=3928.1;range_low=3900
+2026-11-03,pre_range,GC=F,skipped,range too wide: 0.942 ATR > 0.8,0,0,0,,
+2026-11-04,pre_range,GC=F,skipped,range too wide: 1.678 ATR > 0.8,0,0,0,,
+2026-11-05,pre_range,GC=F,skipped,range too wide: 1.156 ATR > 0.8,0,0,0,,
+2026-11-06,pre_range,GC=F,skipped,range too wide: 0.937 ATR > 0.8,0,0,0,,
+2026-11-09,pre_range,GC=F,skipped,range too wide: 1.078 ATR > 0.8,0,0,0,,
+2026-11-10,pre_range,GC=F,scanned,,1,0,0,,atr=74.4928;coverage=1;range=33.5;range_atr=0.449708;range_high=4150.7;range_low=4117.2
+2026-11-11,pre_range,GC=F,scanned,,0,0,0,,atr=83.4428;coverage=1;range=40.5999;range_atr=0.486559;range_high=4074.7;range_low=4034.1
+2026-11-12,pre_range,GC=F,scanned,,1,0,0,,atr=84.9714;coverage=1;range=45.2998;range_atr=0.533118;range_high=4005.9;range_low=3960.6
+2026-11-13,pre_range,GC=F,scanned,,0,0,0,,atr=90.0714;coverage=1;range=44.2;range_atr=0.490721;range_high=3927.2;range_low=3883
+2026-11-16,pre_range,GC=F,scanned,,0,0,0,,atr=86.5999;coverage=1;range=68.3;range_atr=0.788685;range_high=3903.5;range_low=3835.2
+2026-11-17,pre_range,GC=F,scanned,,0,0,0,,atr=80.3857;coverage=1;range=43.7002;range_atr=0.543632;range_high=3889.6;range_low=3845.9
+2026-11-18,pre_range,GC=F,skipped,range too wide: 1.024 ATR > 0.8,0,0,0,,
+2026-11-19,pre_range,GC=F,scanned,,0,0,0,,atr=86.7499;coverage=1;range=65;range_atr=0.74928;range_high=3759.5;range_low=3694.5
+2026-11-20,pre_range,GC=F,skipped,range too wide: 1.289 ATR > 0.8,0,0,0,,
+2026-11-23,pre_range,GC=F,skipped,range too wide: 1.412 ATR > 0.8,0,0,0,,
+2026-11-24,pre_range,GC=F,scanned,,1,0,0,,atr=91.3;coverage=1;range=64.0999;range_atr=0.702079;range_high=3676.7;range_low=3612.6
+2026-11-25,pre_range,GC=F,scanned,,0,0,0,,atr=98.35;coverage=1;range=62.5999;range_atr=0.636501;range_high=3573.9;range_low=3511.3
+2026-11-26,pre_range,GC=F,skipped,incomplete pre-session range: 60/96 bars,0,0,0,,
+2026-11-27,pre_range,GC=F,skipped,incomplete pre-session range: 0/96 bars,0,0,0,,
+2026-11-30,pre_range,GC=F,scanned,,0,0,0,,atr=96.7643;coverage=1;range=58.7;range_atr=0.606628;range_high=3731.3;range_low=3672.6
+2026-12-01,pre_range,GC=F,scanned,,1,0,0,,atr=93.0143;coverage=1;range=64.0999;range_atr=0.68914;range_high=3677.2;range_low=3613.1
+2026-12-02,pre_range,GC=F,scanned,,1,0,0,,atr=95.5143;coverage=1;range=49.8;range_atr=0.521388;range_high=3644.6;range_low=3594.8
+2026-12-03,pre_range,GC=F,scanned,,1,0,0,,atr=102.129;coverage=1;range=53.3;range_atr=0.521892;range_high=3716.2;range_low=3662.9
+2026-12-04,pre_range,GC=F,skipped,range too wide: 1.167 ATR > 0.8,0,0,0,,
+2026-12-07,pre_range,GC=F,scanned,,0,0,0,,atr=106.964;coverage=1;range=69.8;range_atr=0.652555;range_high=3847.8;range_low=3778
